@@ -1,6 +1,6 @@
 # StepCast
 
-[![DOI](https://zenodo.org/badge/github/1471309411.svg)](https://doi.org/10.5281/zenodo.24575109)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24575109.svg)](https://doi.org/10.5281/zenodo.24575109)
 
 **Turn a screen recording into a step-by-step interactive lesson.**
 
